@@ -1,15 +1,46 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bs-socialprofile-desc": "BlueSpiceSocial کیتے پروفائل ہستی",
 	"bs-socialprofile-type": "پروفائل",
+	"bs-socialprofile-entityaction-changeimage": "ورتن آلے دی تصویر",
+	"bs-social-entityaction-editprofilefields": "پروفائل ڈیٹا",
+	"bs-socialprofile-entity-fatalstatus-save-invaliduser": "غلط 'User' ݙتا ڳئے",
 	"bs-social-profile-field-name": "ناں",
 	"bs-social-profile-field-email": "ای میل",
 	"bs-social-profile-field-title": "عنوان",
+	"bs-social-profile-field-title-value": "{{GENDER:$1|مسٹر|مسز|}}",
 	"bs-social-profile-field-department": "شعبہ",
+	"bs-social-profile-field-function": "عہدہ",
 	"bs-social-profile-field-location": "محل وقوع",
 	"bs-social-profile-field-phone": "ٹیلی فون",
-	"socialprofiles": "پروفائلاں"
+	"bs-social-profile-field-validate-no-integer": "$1 ڳݨتری ہووݨا چاہیدے",
+	"bs-socialprofile-special-profiles-heading": "پروفائل",
+	"bs-social-profile-infoshowemail": "پروفائل وچ ای میل ایڈریس ݙیکھو",
+	"socialprofiles": "پروفائلاں",
+	"bs-socialprofile-switch-classicprofile-label": "کلاسک پروفائل",
+	"bs-socialprofile-switch-modernprofile-label": "جدید پروفائل",
+	"bs-socialprofile-switch-classicprofile-tooltip": "کلاسک پروفائل تے ونڄو",
+	"bs-socialprofile-switch-modernprofile-tooltip": "جدید پروفائل تے ونڄو",
+	"action-social-editothersprofile": "ٻیاں ورتن آلیاں دا پروفائل سودھو",
+	"right-social-editothersprofile": "ٻئے ورتن آلیاں دے پروفائل دی ترمیم کرو",
+	"action-socialprofile-viewspecialpage": "خاص صفحہ \"{{int:socialprofiles}}\" ݙیکھو",
+	"right-socialprofile-viewspecialpage": "خاص صفحہ \"{{int:socialprofiles}}\" ویکھو",
+	"bs-socialprofile-tag-socialentityprofile-desc": "ورتن آلے دا پروفائل ٹیگ نال صفحے وچ شامل تھی سڳدے",
+	"bs-socialprofile-ve-socialentityprofileinspector-title": "SocialEntityProfile",
+	"bs-socialprofile-ve-socialentityprofile-attr-username-label": "ورتن آلے دا ناں",
+	"bs-socialprofile-ve-socialentityprofile-attr-username-help": "اوں ورتن آلے دا ناں جیڑھا ایں ٹیگ نال صفحے تے ݙکھایا ونڄݨے",
+	"bs-socialprofile-ve-socialentityprofile-attr-rendertype-label": "نمائش قسم",
+	"bs-socialprofile-ve-socialentityprofile-attr-rendertype-help": "صفحے تے پروفائل کیویں ݙکھایا ویندے۔ تساں list، short، default، تے page وچوں چُݨ سڳدے وے۔",
+	"bs-socialprofile-tag-socialentityprofile-attr-rendertype-option-list": "لسٹ",
+	"bs-socialprofile-tag-socialentityprofile-attr-rendertype-option-short": "مختصر",
+	"bs-socialprofile-tag-socialentityprofile-attr-rendertype-option-default": "طے شدہ",
+	"bs-socialprofile-tag-socialentityprofile-attr-rendertype-option-page": "صفحہ",
+	"bs-socialprofile-droplet-name": "ورتن آلے دا پروفائل",
+	"bs-socialprofile-droplet-description": "ایں صفحے تے ورتن آلے دا پروفائل شامل تھیسی",
+	"bs-socialprofile-userimage-alt": "ورتن آلے $1 کیتے ورتن آلے پروفائل تصویر"
 }
